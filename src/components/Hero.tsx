@@ -17,7 +17,7 @@ function Hero() {
           </p>
 
           <div className="hero-buttons">
-            <a href="" className="btn btn-primary">作品を見る</a>
+            <a href="#works" className="btn btn-primary">作品を見る</a>
             <a
               href="https://github.com/fumiaki10"
               className="btn btn-secondary"
