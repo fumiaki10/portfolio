@@ -19,7 +19,7 @@ function Hero() {
           <div className="hero-buttons">
             <a href="#works" className="btn btn-primary">作品を見る</a>
             <a
-              href="https://github.com/fumiaki10"
+              href="https://github.com/fumiaki10/clipnote"
               className="btn btn-secondary"
               target="_blank"
               rel="noopener noreferrer"

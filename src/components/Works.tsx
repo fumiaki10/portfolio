@@ -36,7 +36,7 @@ function Works() {
               </div>
               <div className="work-link">
                 <a href="https://clipnote-six.vercel.app/" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm">Live Demo</a>
-                <a href="https://github.com/fumiaki10" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm">GitHub</a>
+                <a href="https://github.com/fumiaki10/clipnote" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm">GitHub</a>
 
               </div>
             </div>
