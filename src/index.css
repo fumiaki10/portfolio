@@ -1,8 +1,89 @@
 /* リセットcss */
+/* 全ての要素の直前直後含めての初期設定 */
 *,
 *::before,
 *::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+:root {
+  --color-bg: #1e1e1e;
+  /*全体背景 */
+  --color-section-a: #2a2a2a;
+  /* Hero・Works*/
+  --color-section-b: #252525;
+  /* About・Contact*/
+  --color-card: #333333;
+  /*カード背景 */
+  --color-tag: #444444;
+  /*タグ背景 */
+  --color-text: #ffffff;
+  /* メインテキスト*/
+  --color-text-sub: #cccccc;
+  /* サブテキスト*/
+  --color-accent: #f5e9da;
+  /* アクセント色*/
+}
+
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN',
+    'Hiragino Sans', Meiryo, sans-serif;
+  line-height: 1.6;
+}
+
+/* セクション共通スタイル */
+section {
+  width: 100%;
+  padding: 80px 120px;
+  /*余白*/
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ボタン共通スタイル */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2 ease;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+}
+
+/* タグ共通スタイル */
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: var(--color-tag);
+  color: var(--color-text);
+  font-size: 12px;
+  border-radius: 4px;
+  margin: 2px;
 }
