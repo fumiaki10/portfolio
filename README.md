@@ -1,73 +1,61 @@
-# React + TypeScript + Vite
+# Portfolio Site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 概要
+フロントエンドエンジニア・クリエイター志望のポートフォリオサイトです。
+Figmaでの情報設計から始まり、React + TypeScriptでフルスクラッチ実装しました。
 
-Currently, two official plugins are available:
+## デモ
+🔗 **Live Demo:** https://portfolio-○○○.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 使用技術
+- **フロントエンド:** React 18, TypeScript
+- **ビルドツール:** Vite
+- **スタイリング:** CSS（カスタムプロパティ、Flexbox、レスポンシブデザイン）
+- **デザイン:** Figma
+- **デプロイ:** Vercel
 
-## React Compiler
+## 制作の背景・目的
+自分の技術力と制作プロセスを採用担当者に伝えるため、情報設計から実装まで一貫して手がけたポートフォリオサイトです。「技術とクリエイティブの融合」というコンセプトのもと、エンジニアとしての論理的思考力とクリエイターとしての表現力を両立させることを目指しました。
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## セクション構成
 
-## Expanding the ESLint configuration
+### Hero セクション
+- キャッチコピーによる第一印象の設計
+- 自作アプリ（ClipNote）のスクリーンショット配置
+- 「作品を見る」「GitHub」への明確な導線
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### About & Skills セクション  
+- 介護職からエンジニアを目指した背景の説明
+- Frontend / Backend / Creative & Tools の3カテゴリでスキルを整理
+- 左右分割レイアウトによる情報の見やすさを重視
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Works セクション
+- サイドバー型レイアウトでメイン作品（ClipNote）を強調
+- **ClipNote:** React + TypeScript + Vite + Vercel
+- **フリマアプリ:** Ruby on Rails
+- **音声認識ツール:** Python
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Contact セクション
+- シンプルで分かりやすい連絡手段の提示
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 工夫した点・苦労した点
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 情報設計とデザインプロセス
+Figmaでワイヤーフレームを作成してから実装に着手。採用担当者の視線の流れを意識し、「この人は何ができるのか」を段階的に理解できる構成にしました。
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### レイアウト設計の技術的工夫
+Hero セクションでは、`max-width: 520px` による画像幅制限とFlexboxの `flex: 1` を組み合わせることで、左側テキストエリアに最適な幅（約620px）を確保し、タイトルの自然な改行を実現しました。
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### レスポンシブ対応
+デスクトップ・タブレット・スマホの各デバイスで最適な表示を実現。特にスマホでは `flex-direction: column` による縦並び表示に切り替え、情報の読みやすさを維持しました。
+
+### 一貫性のあるデザインシステム
+CSS カスタムプロパティでカラーシステムを一元管理し、全セクションで統一感のある見た目を実現しました。
+
+## 今後の改善予定
+- Works セクションのプロジェクト詳細ページ追加
+- ダークモード・ライトモードの切り替え機能
+- アニメーションによるインタラクション強化
+
+## 制作者について
+「自分が本当に使いたいもの」を形にすることを大切にしながら、技術とクリエイティブの力で多くの人に価値を届けるエンジニアを目指しています。
