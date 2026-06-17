@@ -89,6 +89,8 @@ section {
 }
 
 
+
+
 /* =====================
    Hero セクション
 ===================== */
@@ -167,4 +169,274 @@ section {
 
 .hero-image:hover {
   transform: translateY(-4px);
+}
+
+/* =====================
+   共通スタイル
+===================== */
+/* .section-title {} */
+
+/* =====================
+   About セクション
+===================== */
+.about {
+  background-color: var(--color-section-b);
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  padding: 80px 120px;
+}
+
+.about-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* 左側：自己紹介エリア */
+.about-content {
+  flex: 1;
+}
+
+/* .section-title{} */
+.about-text {
+  font-size: 15px;
+  color: var(--color-text-sub);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-text:last-child {
+  margin-bottom: 0;
+}
+
+/* 右側：スキル */
+
+.skill-content {
+  flex: 1;
+}
+
+.skill-group {
+  margin-bottom: 24px;
+}
+
+.skill-group:last-child {
+  margin-bottom: 0;
+}
+
+.skill-category {
+  font-size: 12px;
+  color: var(--color-accent);
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* .tag {} */
+
+/* =====================
+   Works セクション
+===================== */
+
+.works {
+  background-color: var(--color-section-a);
+  min-height: 800px;
+  display: flex;
+  align-items: center;
+  padding: 80px 120px;
+}
+
+.works-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* 左側：サイドバー */
+.works-sidebar {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.works-description {
+  font-size: 14px;
+  color: var(--color-text-sub);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.works-sidebar-tags {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+/* 右側：メインエリア */
+.works-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* 共通カードスタイル */
+.work-card {
+  background-color: var(--color-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.work-content {
+  padding: 32px;
+}
+
+.work-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.work-text {
+  font-size: 14px;
+  color: var(--color-text-sub);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.work-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.work-links {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+/* メインカード固有（ClipNote） */
+
+.work-image-wrapper {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  background-color: #222;
+}
+
+.work-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* サブ作品グリッド */
+.sub-works-grid {
+  display: flex;
+  gap: 24px;
+}
+
+.sub-card {
+  flex: 1;
+}
+
+.sub-card .work-content {
+  padding: 24px;
+}
+
+.sub-card .work-title {
+  font-size: 18px;
+}
+
+/* Worksセクション用レスポンシブ */
+@media(max-width:768px) {
+  .works {
+    padding: 60px 24px;
+  }
+
+  .works-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .works-sidebar {
+    width: 100%;
+  }
+
+  .works-sidebar-tags {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sub-works-grid {
+    flex-direction: column;
+  }
+}
+
+@media(max-width:480px) {
+  .works {
+    padding: 40px 16px;
+  }
+}
+
+/* =====================
+   Contact セクション
+===================== */
+
+.contact {
+  background-color: var(--color-section-b);
+  min-height: 300px;
+  text-align: center;
+  padding: 100px 24px;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-text {
+  font-size: 16px;
+  color: var(--color-text-sub);
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+@media(max-width:480px) {
+  .contact-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
 }

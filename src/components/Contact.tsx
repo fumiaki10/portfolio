@@ -1,13 +1,21 @@
 function Contact() {
   return (
-    <section style={{
-      backgroundColor: 'var(--color-section-b)',
-      minHeight: '300px',
-      display: 'flex',
-      alignItems: 'center'
-    }}>
-      <div className="container">
-        <p style={{ fontSize: '18px' }}>Contact セクション(実装準備完了)</p>
+    <section className="contact" id="contact">
+      <div className="contact-container">
+        <h2 className="section-title">CONTACT</h2>
+        <p className="contact-text">ご興味を持っていただけましたら、GitHubまたはメールからご連絡ください。
+        </p>
+        <div className="contact-buttons">
+          <a href="" className="btn btn-primary">メールを送る</a>
+          <a
+            href="https://github.com/fumiaki10"
+            className="btn btn-secondary"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            GitHub
+          </a>
+        </div>
       </div>
     </section>
   )
