@@ -89,6 +89,8 @@ section {
 }
 
 
+
+
 /* =====================
    Hero セクション
 ===================== */
@@ -168,3 +170,76 @@ section {
 .hero-image:hover {
   transform: translateY(-4px);
 }
+
+/* =====================
+   共通スタイル
+===================== */
+.section-title {}
+
+/* =====================
+   About セクション
+===================== */
+.about {
+  background-color: var(--color-section-b);
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  padding: 80px 120px;
+}
+
+.about-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* 左側：自己紹介エリア */
+.about-content {
+  flex: 1;
+}
+
+/* .section-title{} */
+.about-text {
+  font-size: 15px;
+  color: var(--color-text-sub);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-text:last-child {
+  margin-bottom: 0;
+}
+
+/* 右側：スキル */
+
+.skill-content {
+  flex: 1;
+}
+
+.skill-group {
+  margin-bottom: 24px;
+}
+
+.skill-group:last-child {
+  margin-bottom: 0;
+}
+
+.skill-category {
+  font-size: 12px;
+  color: var(--color-accent);
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* .tag {} */
