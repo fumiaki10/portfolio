@@ -5,7 +5,7 @@
 Figmaでの情報設計から始まり、React + TypeScriptでフルスクラッチ実装しました。
 
 ## デモ
-🔗 **Live Demo:** https://portfolio-○○○.vercel.app
+🔗 **Live Demo:** https://portfolio-chi-seven-f4ubrxr0os.vercel.app/
 
 ## 使用技術
 - **フロントエンド:** React 18, TypeScript
