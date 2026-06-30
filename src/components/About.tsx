@@ -21,7 +21,6 @@ function About() {
             <p className="skill-category">Frontend</p>
             <div className="skill-tags">
               <span className="tag">React</span>
-              <span className="tag">TypeScript</span>
               <span className="tag">JavaScript</span>
               <span className="tag">HTML</span>
               <span className="tag">CSS</span>

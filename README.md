@@ -2,13 +2,13 @@
 
 ## 概要
 フロントエンドエンジニア・クリエイター志望のポートフォリオサイトです。
-Figmaでの情報設計から始まり、React + TypeScriptでフルスクラッチ実装しました。
+Figmaでの情報設計から始まり、Reactでフルスクラッチ実装しました。
 
 ## デモ
 🔗 **Live Demo:** https://portfolio-chi-seven-f4ubrxr0os.vercel.app/
 
 ## 使用技術
-- **フロントエンド:** React 18, TypeScript
+- **フロントエンド:** React 18
 - **ビルドツール:** Vite
 - **スタイリング:** CSS（カスタムプロパティ、Flexbox、レスポンシブデザイン）
 - **デザイン:** Figma

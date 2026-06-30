@@ -20,7 +20,7 @@ function Works() {
           {/* メイン作品：ClipNote */}
           <div className="work-card main-card">
             <div className="work-image-wrapper">
-              <img src="/clipnote-hero.png" alt="ClipNote" className="work-image" />
+              <img src="/top.png" alt="ClipNote" className="work-image" />
             </div>
             <div className="work-content">
               <h3 className="work-title">ClipNote</h3>
@@ -30,7 +30,6 @@ function Works() {
 
               <div className="work-tags">
                 <div className="tag">React</div>
-                <div className="tag">TypeScript</div>
                 <div className="tag">Vite</div>
                 <div className="tag">Vercel</div>
               </div>

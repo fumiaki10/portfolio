@@ -33,7 +33,7 @@ function Hero() {
         <div className="hero-visual">
           <div className="hero-image-wrapper">
             <img
-              src="/clipnote-hero.png"
+              src="/top.png"
               alt="ClipNote アプリのスクリーンショット"
               className="hero-image"
             />
