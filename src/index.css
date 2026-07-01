@@ -92,10 +92,21 @@ section {
    ヘッダー
 ===================== */
 .header-content {
+  background-color: #1e1e1e;
   height: 70px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: fixed;
+  width: 100%;
+  transform: translateY(0);
+  opacity: 1;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.header-content.hidden {
+  transform: translateY(-100%);
+  opacity: 0;
 }
 
 .header-main {
